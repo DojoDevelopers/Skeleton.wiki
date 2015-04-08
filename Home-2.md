@@ -9,4 +9,4 @@
     - Máximo 10 minutos para conclusão (levantamento de pontos positivos/negativos)
 
 ## Temas
-  - [TDD](temas/tdd)
+  - [TDD](TDD)
