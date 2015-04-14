@@ -11,6 +11,7 @@
 ## Desafios
   - Criar uma página na Wiki para cada tema abordado;
   - Criar tópicos (se houver) nesta página e linkar o referente projeto em cada um.
+  - Referência: http://dojopuzzles.com
 
 ## Temas
   - [TDD](TDD)
