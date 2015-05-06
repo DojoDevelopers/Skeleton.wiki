@@ -14,5 +14,9 @@
   - Colocar pontos positivos/negativos e observações no readme do projeto.
   - Referência: http://dojopuzzles.com
 
+## Como iniciar
+  - Digite no seu terminal: `composer create-project dojodevelopers/skeleton diretorio-destino`
+  - Abra o `diretorio-destino` no seu editor/IDE, e comece a codificar!
+
 ## Temas
   - [TDD](TDD)
