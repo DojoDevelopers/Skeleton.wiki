@@ -16,5 +16,6 @@
 ## Calculate Geometric Forms
 
     - Assert de Keys, False, Empty
+    - Baby Steps
 
 [Projeto](https://github.com/DojoDevelopers/2015-05-13-calculate-geometric-forms)
