@@ -1,3 +1,9 @@
+## Queue
+
+    - Utilização dos métodos setUpBeforeClass
+    - Utilização da annotation @depends
+[Projeto](https://github.com/DojoDevelopers/2015-05-27-queue)
+
 ## Body Mass Index
 
     - Assert de Exceptions
